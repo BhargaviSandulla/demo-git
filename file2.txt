@@ -1,0 +1,11 @@
+This code will create:
+
+A VPC with CIDR 10.0.0.0/16
+
+A Public Subnet (10.0.1.0/24)
+
+A Private Subnet (10.0.2.0/24)
+
+An Internet Gateway
+
+A Public Route Table that routes internet traffic
