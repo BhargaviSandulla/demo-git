@@ -1,0 +1,4 @@
+# Configure AWS Provider
+provider "aws" {
+  region = "ap-south-1"
+}
